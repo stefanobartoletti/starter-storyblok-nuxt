@@ -223,8 +223,8 @@ importers:
         specifier: ^6.3.2
         version: 6.3.2(@typescript-eslint/typescript-estree@8.72.2(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/utils@8.72.2(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vue/compiler-sfc@3.5.46)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(globals@17.14.0)(supports-color@10.2.2)(tailwindcss@4.3.5)(typescript@6.0.3)
       '@storyblok/schema':
-        specifier: ^0.8.0
-        version: 0.8.0
+        specifier: ^1.2.0
+        version: 1.2.0
       eslint:
         specifier: ^10.15.0
         version: 10.15.0(jiti@2.7.0)(supports-color@10.2.2)
@@ -2051,6 +2051,9 @@ packages:
 
   '@storyblok/schema@0.8.0':
     resolution: {integrity: sha512-J/fhaAdWHvBwT3+NoyjpM9IoV7w9OJASjPJi0IOG8vUjTot83pK/hu15TBT/Es0WIyeZ7sxMzTH8O1GFYVlIRw==}
+
+  '@storyblok/schema@1.2.0':
+    resolution: {integrity: sha512-S7euxIqXoll54zsWQaroSL0kMHJsexuxjAZNV+j8u3hgKO9iqNR+US64ESUWBPc1u6HvgFm66VzSEi1Rf2Lz+g==}
 
   '@storyblok/vue@11.5.0':
     resolution: {integrity: sha512-yUZFRkCDHCJRRmwIT7Omo4yHsiqgoUwXXV/oJ3Rtfbneb1mP5WzTJ9rFl/nLXDjF5A9z1+pOmRwoDr2+1EVNDg==}
@@ -8179,6 +8182,11 @@ snapshots:
       - utf-8-validate
 
   '@storyblok/schema@0.8.0':
+    dependencies:
+      '@standard-schema/spec': 1.1.0
+      zod: 4.6.7
+
+  '@storyblok/schema@1.2.0':
     dependencies:
       '@standard-schema/spec': 1.1.0
       zod: 4.6.7
