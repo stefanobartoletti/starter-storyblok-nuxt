@@ -1,5 +1,5 @@
 import type { BlockContent } from '@storyblok/schema'
-import type { SbBlokData } from '@storyblok/vue'
+import type { StoryblokBlockData } from '@storyblok/vue'
 import type { Blocks } from '../../cms/src/schemaTypes'
 
 /** Delivered content of a block, derived from the schema. */
@@ -17,7 +17,7 @@ export interface Story<T> {
   content: T
 }
 
-/** Type-only cast for `<StoryblokComponent>` (see README). */
-export function asBlok(content: unknown): SbBlokData {
-  return content as SbBlokData
+/** Type-only cast for `<StoryblokBlock>` (see README). */
+export function asBlock(content: unknown): StoryblokBlockData {
+  return content as StoryblokBlockData
 }

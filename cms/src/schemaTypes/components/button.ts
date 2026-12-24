@@ -3,7 +3,7 @@ import { defineBlock, defineField } from '@storyblok/schema'
 import { ROUTABLE_DOCUMENT_TYPES } from '../../../../shared'
 import { colors, folders } from '../lib'
 
-/** Rendered by `ButtonLink.vue`, not `<StoryblokComponent>` (see README). */
+/** Rendered by `ButtonLink.vue`, not `<StoryblokBlock>` (see README). */
 export const button = defineBlock({
   name: 'button',
   display_name: 'Button',

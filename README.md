@@ -36,7 +36,7 @@ cms/src/schemaTypes/
 - `shared/index.ts` holds `ROUTABLE_DOCUMENT_TYPES`, which both sides read:
   - the schema uses it to limit link fields to stories that have a URL;
   - the catch-all route uses it to return a 404 for everything else, such as `/config/site-config`.
-- `app/utils/cmsFragments.ts` derives `Content<'block-name'>` from the schema. Every component types its `blok` prop with it, so a renamed or removed field is a type error rather than a blank spot on the page.
+- `app/utils/cmsFragments.ts` derives `Content<'block-name'>` from the schema. Every component types its `block` prop with it, so a renamed or removed field is a type error rather than a blank spot on the page.
 
 ### Workflow
 
@@ -92,8 +92,8 @@ To add a block:
 
 - **Component registration:** blocks resolve to components by Nuxt's `global/` naming, so `global/section/Hero.vue` becomes `SectionHero`, which renders `section-hero`. The Storyblok module's own `componentsDir` is off because it would flatten that name to `Hero`.
 - **`allow` on `bloks` fields:** besides restricting the editor, it types the field. A field declared without it is an untyped array.
-- **`asBlok()`:** the SDK's blok type has no `null`, but the API returns `null` for empty fields. The cast only reconciles the types.
-- **`button`:** rendered by `ButtonLink.vue`, because `<StoryblokComponent>` would resolve the name `button` to the native element.
+- **`asBlock()`:** the SDK's block type has no `null`, but the API returns `null` for empty fields. The cast only reconciles the types.
+- **`button`:** rendered by `ButtonLink.vue`, because `<StoryblokBlock>` would resolve the name `button` to the native element.
 - **Rich text links:** the default renderer emits story links as relative hrefs ([monoblok#146](https://github.com/storyblok/monoblok/issues/146)), so `RichtextLink.vue` routes them like `resolveLink`.
 - **Look:** the design tokens (two typefaces, six colours) and the button and rich text styles are in `app/assets/css/main.css`. [`@nuxt/fonts`](https://fonts.nuxt.com) downloads Archivo and Source Serif 4 from Google Fonts at build time and serves them with the site, so visitors' browsers never contact Google.
 - **Accessibility checker:** [`@storyblok/accessibility-checker`](https://www.storyblok.com/docs/libraries/js/accessibility-checker) answers the Visual Editor's **A11y** tab (open a story, **A11Y**, **Check story**) with axe-core findings, linked to their block. `app/plugins/storyblok-accessibility-checker.client.ts` loads it on `draft` builds only, and axe-core only downloads when a check runs. Findings cover the whole page, layout included, and every editor in the space sees them. To drop it, delete the plugin and `pnpm remove @storyblok/accessibility-checker`.

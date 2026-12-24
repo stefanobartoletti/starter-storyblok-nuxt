@@ -1,4 +1,5 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+import type { ContentApiClientConfig } from '@storyblok/vue'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineNuxtConfig({
@@ -27,9 +28,9 @@ export default defineNuxtConfig({
   },
 
   storyblok: {
-    accessToken: process.env.STORYBLOK_DELIVERY_API_TOKEN,
-    apiOptions: {
-      region: process.env.STORYBLOK_REGION || 'eu',
+    clientOptions: {
+      accessToken: process.env.STORYBLOK_DELIVERY_API_TOKEN,
+      region: (process.env.STORYBLOK_REGION || 'eu') as ContentApiClientConfig['region'],
     },
     // Blocks are registered from `app/components/global/` instead (see README)
     componentsDir: '',

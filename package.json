@@ -23,7 +23,7 @@
     "@nuxt/fonts": "^1.2.2",
     "@nuxt/image": "^2.2.1",
     "@storyblok/accessibility-checker": "^0.2.0",
-    "@storyblok/nuxt": "^11.3.2",
+    "@storyblok/nuxt": "^12.0.0",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
     "nuxt": "^4.6.4",
@@ -35,10 +35,10 @@
     "@nuxt/devtools": "^4.3.0",
     "@nuxt/eslint": "^1.17.0",
     "@stefanobartoletti/eslint-config": "^6.3.2",
-    "@storyblok/schema": "^0.8.0",
+    "@storyblok/schema": "^1.2.0",
     "eslint": "^10.15.0",
     "jiti": "^2.7.0",
-    "storyblok": "4.27.1",
+    "storyblok": "4.35.0",
     "typescript": "^6.0.3",
     "vue-tsc": "^3.3.14"
   }

@@ -21,7 +21,7 @@
           "type": "paragraph",
           "content": [
             {
-              "text": "How the same definitions give every Vue component a fully typed blok prop.",
+              "text": "How the same definitions give every Vue component a fully typed block prop.",
               "type": "text"
             }
           ]
@@ -178,7 +178,7 @@
         }
       ]
     },
-    "summary": "How the same definitions give every Vue component a fully typed blok prop.",
+    "summary": "How the same definitions give every Vue component a fully typed block prop.",
     "component": "blog-post",
     "seo_image": null,
     "seo_title": "",

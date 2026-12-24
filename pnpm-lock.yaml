@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@nuxt/fonts':
         specifier: ^1.2.2
-        version: 1.2.2(@devframes/agentic@1.4.0)(@nuxt/schema@4.6.4)(cac@7.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.1)(ioredis@5.11.1(supports-color@10.2.2))(jiti@2.7.0)(lightningcss@1.33.0)(magic-string@1.4.5)(mlly@1.8.2)(postcss@8.5.32)(rolldown@1.2.19)(rollup@4.68.2)(srvx@1.0.8)(vite@8.3.8)
+        version: 1.2.2(@nuxt/schema@4.6.4)(cac@7.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.1)(ioredis@5.11.1(supports-color@10.2.2))(jiti@2.7.0)(lightningcss@1.33.0)(magic-string@1.4.5)(mlly@1.8.2)(postcss@8.5.32)(rolldown@1.2.19)(rollup@4.68.2)(srvx@1.0.8)(vite@8.3.8)
       '@nuxt/image':
         specifier: ^2.2.1
         version: 2.2.1(@nuxt/schema@4.6.4)(@types/node@26.6.6)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(rolldown@1.2.19)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.2)(vite@8.3.8))(unstorage@1.17.6(db0@0.3.4)(ioredis@5.11.1(supports-color@10.2.2)))
@@ -195,8 +195,8 @@ importers:
         specifier: ^0.2.0
         version: 0.2.0
       '@storyblok/nuxt':
-        specifier: ^11.3.2
-        version: 11.3.2(nuxt@4.6.4(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.13(supports-color@10.2.2)))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.13(supports-color@10.2.2)))(@oxc-project/types@0.156.0)(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(@vue/compiler-sfc@3.5.46)(acorn@8.19.0)(bare-buffer@3.7.1)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.28.2)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(giget@3.3.1)(ioredis@5.11.1(supports-color@10.2.2))(lightningcss@1.33.0)(mlly@1.8.2)(optionator@0.9.4)(rolldown@1.2.19)(rollup-plugin-visualizer@7.1.3(rolldown@1.2.19)(rollup@4.68.2))(rollup@4.68.2)(srvx@1.0.8)(supports-color@10.2.2)(terser@5.51.2)(typescript@6.0.3)(vite@8.3.8)(vue-tsc@3.3.14(typescript@6.0.3))(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3))
+        specifier: ^12.0.0
+        version: 12.0.0(nuxt@4.6.4(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.13(supports-color@10.2.2)))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.13(supports-color@10.2.2)))(@oxc-project/types@0.156.0)(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(@vue/compiler-sfc@3.5.46)(acorn@8.19.0)(bare-buffer@3.7.1)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.28.2)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(giget@3.3.1)(ioredis@5.11.1(supports-color@10.2.2))(lightningcss@1.33.0)(mlly@1.8.2)(optionator@0.9.4)(rolldown@1.2.19)(rollup-plugin-visualizer@7.1.3(rolldown@1.2.19)(rollup@4.68.2))(rollup@4.68.2)(srvx@1.0.8)(supports-color@10.2.2)(terser@5.51.2)(typescript@6.0.3)(vite@8.3.8)(vue-tsc@3.3.14(typescript@6.0.3))(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3))
       '@tailwindcss/typography':
         specifier: ^0.5.20
         version: 0.5.20(tailwindcss@4.3.5)
@@ -218,7 +218,7 @@ importers:
     devDependencies:
       '@nuxt/devtools':
         specifier: ^4.3.0
-        version: 4.3.0(@devframes/agentic@1.4.0)(@devframes/hub-ui@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@devframes/json-render@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0))(devframe@1.4.0))(@nuxt/kit@4.7.0(@nuxt/schema@4.6.4)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(rolldown@1.2.19)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.2)(vite@8.3.8)))(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(nitropack@2.13.6(bare-buffer@3.7.1)(rolldown@1.2.19)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.3.8))(rolldown@1.2.19)(rollup@4.68.2)(srvx@1.0.8)(unstorage@1.17.6(db0@0.3.4)(ioredis@5.11.1(supports-color@10.2.2)))(vite@8.3.8)(vue@3.5.46(typescript@6.0.3))
+        version: 4.3.0(@devframes/hub-ui@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@devframes/json-render@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0))(devframe@1.4.0))(@nuxt/kit@4.7.0(@nuxt/schema@4.6.4)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(rolldown@1.2.19)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.2)(vite@8.3.8)))(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(nitropack@2.13.6(bare-buffer@3.7.1)(rolldown@1.2.19)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.3.8))(rolldown@1.2.19)(rollup@4.68.2)(srvx@1.0.8)(unstorage@1.17.6(db0@0.3.4)(ioredis@5.11.1(supports-color@10.2.2)))(vite@8.3.8)(vue@3.5.46(typescript@6.0.3))
       '@nuxt/eslint':
         specifier: ^1.17.0
         version: 1.17.0(@nuxt/schema@4.6.4)(@typescript-eslint/utils@8.72.2(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vue/compiler-sfc@3.5.46)(confbox@0.3.2)(crossws@0.4.17(srvx@1.0.8))(dotenv@17.4.2)(esbuild@0.28.2)(eslint-plugin-format@2.0.1(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2)))(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(rolldown@1.2.19)(rollup@4.68.2)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.2)(vite@8.3.8))(vite@8.3.8)
@@ -226,8 +226,8 @@ importers:
         specifier: ^6.3.2
         version: 6.3.2(@typescript-eslint/typescript-estree@8.72.2(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/utils@8.72.2(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vue/compiler-sfc@3.5.46)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(globals@17.14.0)(supports-color@10.2.2)(tailwindcss@4.3.5)(typescript@6.0.3)
       '@storyblok/schema':
-        specifier: ^0.8.0
-        version: 0.8.0
+        specifier: ^1.2.0
+        version: 1.2.0
       eslint:
         specifier: ^10.15.0
         version: 10.15.0(jiti@2.7.0)(supports-color@10.2.2)
@@ -235,8 +235,8 @@ importers:
         specifier: ^2.7.0
         version: 2.7.0
       storyblok:
-        specifier: 4.27.1
-        version: 4.27.1(@types/node@26.6.6)(magicast@0.5.5)
+        specifier: 4.35.0
+        version: 4.35.0(@types/node@26.6.6)(magicast@0.5.5)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -1287,6 +1287,9 @@ packages:
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
 
+  '@isaacs/nonrecursive-glob-match@1.1.10':
+    resolution: {integrity: sha512-pQMvZGBgtTvvolXXMI9LP5wlvBWgSXYV9tsjn46E7oh6+LSm+xKCLwBEGblk6XUlyjcbKd1m4khoIwaiMCXs+w==}
+
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
 
@@ -2224,23 +2227,29 @@ packages:
   '@storyblok/accessibility-checker@0.2.0':
     resolution: {integrity: sha512-EcOZUl4hwx8d3FkQ0BPu21SAVVbXPjU0t9WBkYQbV1KFrBfFM9RerLDIXTHVB6lr8NzPa+hJDsSM1fmWaU/CTw==}
 
-  '@storyblok/api-client@0.13.0':
-    resolution: {integrity: sha512-F4QKA6qJm6kw/LEcF62cfAAFzHV7I+ITiNV9DN8iTwZfg/wfRrR7eBoDrHWgbDibsQf/RrbRLP1J8Dc6P1KBXw==}
+  '@storyblok/api-client@1.1.0':
+    resolution: {integrity: sha512-AGzTJHy5wLHu35kK10zmzPjwqj5n+ktlf/6psMyKjEJbbMsKb8URw99XDOKnvCyY8Nia0/OTGK5FhrRy39qpXA==}
 
-  '@storyblok/js@6.5.0':
-    resolution: {integrity: sha512-Up0Ip1rWxSlsSXfYyjnhFaJHgU4zMVjxSc4ALTWrcV+sxZ0hYLOuHFWv3I+qoV5DnEJqd+hHnq5upH1wzKngEg==}
+  '@storyblok/js@6.6.0':
+    resolution: {integrity: sha512-o5Ge/RG//+2n5d/cC/3lw/B4Z1ulJ1wee6ZA2iXYhEA20a109Hnjx1k0v5dcTIogBuPqwipwe25p7fslEc7dyg==}
 
   '@storyblok/live-preview@0.9.0':
     resolution: {integrity: sha512-nK2ivOwpuS67dZ55vA+etlviE2r/I6smJWr4BjdxzUQex9fzts75pqPeJsOZZtJhS8EhSk6LIn7Z7lR9RoESbQ==}
 
-  '@storyblok/management-api-client@0.14.0':
-    resolution: {integrity: sha512-hF0iWZddjvbpAls9DZuvXyouoM7tan7Sy6xgr/JQbBXPmVsPZmKNEpvAV/VEayF4PQ7StoQZ525WD9u2DvsJXw==}
+  '@storyblok/live-preview@1.1.0':
+    resolution: {integrity: sha512-n+jI89uySfbIUgPzyn4SjZA1OC4MsZu2auXXVTkJIBAr1Y3ZxMYoItPH/raNoFN5VBGNimSXd0DexXBuGeUbQg==}
 
-  '@storyblok/nuxt@11.3.2':
-    resolution: {integrity: sha512-5s85n/Vn7ek+Lm6Pl4IteJMrP+tK4bmt+WuJm47jL/H7SkSjysksEq9OaCNX1qiYhJzdTHvZSUwzOm2f0T7fPQ==}
+  '@storyblok/management-api-client@1.2.0':
+    resolution: {integrity: sha512-ramCCfxeMS++vGRMXz9fAn7rLE2sYE69cxD26V5KN07rH0JKddTBwxnybMJE3ZubZeih+Ga1Snd8am9tp0eAQQ==}
+
+  '@storyblok/nuxt@12.0.0':
+    resolution: {integrity: sha512-UPlm4TR0ZhQpLDiEly5sgjJfxP4QsU2Ip4YY6mZJMSgf0aagCyo1JnJ9uoydRL5o+BI5nXEdB2oWYikz8mWFJA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
-      nuxt: ^3.15.0 || ^4.0.0
+      nuxt: ^3.17.0 || ^4.0.0
+
+  '@storyblok/preview-bridge@2.13.0':
+    resolution: {integrity: sha512-ourc29D0t51sB6R9ZBttkTEaFqQqAepp+QEDZoRXxIQxEGpUm3FIsCibAm3B+gTZzNJc2Zcp2fIw+rwnzksBcQ==}
 
   '@storyblok/preview-bridge@2.8.0':
     resolution: {integrity: sha512-aaZCyqFMNjpbWZ24t5Kt0IBRa6hZwZYFqBds4oK5gqq3+SbTTkZFYcFFm+7Apw/T4RnlSMTKzXvDiwFrDVh8Sg==}
@@ -2251,11 +2260,11 @@ packages:
   '@storyblok/richtext@5.5.2':
     resolution: {integrity: sha512-fEcsUW5cyv8O0ZeMe1cDRYNG79qthfwFV53wgYFoBMvAHb1iyDPGe1tg5o4vnIx392ssCbA+1IyaQyoSnBczGg==}
 
-  '@storyblok/schema@0.8.0':
-    resolution: {integrity: sha512-J/fhaAdWHvBwT3+NoyjpM9IoV7w9OJASjPJi0IOG8vUjTot83pK/hu15TBT/Es0WIyeZ7sxMzTH8O1GFYVlIRw==}
+  '@storyblok/schema@1.2.0':
+    resolution: {integrity: sha512-S7euxIqXoll54zsWQaroSL0kMHJsexuxjAZNV+j8u3hgKO9iqNR+US64ESUWBPc1u6HvgFm66VzSEi1Rf2Lz+g==}
 
-  '@storyblok/vue@11.5.0':
-    resolution: {integrity: sha512-yUZFRkCDHCJRRmwIT7Omo4yHsiqgoUwXXV/oJ3Rtfbneb1mP5WzTJ9rFl/nLXDjF5A9z1+pOmRwoDr2+1EVNDg==}
+  '@storyblok/vue@12.0.0':
+    resolution: {integrity: sha512-IpqX7mN1qGM4S+pLLsGiP/KGdhBEhr1zDW/ufp52qfskrxZrmYw1X7GW9PDckga1oJw5TAFPnQh0WOeNAab28g==}
     peerDependencies:
       vue: '>=3.4'
 
@@ -3146,6 +3155,10 @@ packages:
 
   brace-expansion@5.0.12:
     resolution: {integrity: sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==}
+    engines: {node: 20 || >=22}
+
+  brace-expansion@5.1.6:
+    resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
     engines: {node: 20 || >=22}
 
   braces@3.0.3:
@@ -4834,6 +4847,10 @@ packages:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
 
+  minimatch@11.0.22:
+    resolution: {integrity: sha512-1/hfIjxy9W/DwrhEJSixQiEok82IMlLFK8Wsov3AkQrDz4nYD2jkRhSApxw0enJAodDGUf6Z14aS0IFj5f9SxA==}
+    engines: {node: 20 || >=22}
+
   minimatch@11.0.8:
     resolution: {integrity: sha512-nFQuYSTVrGvysVBps5Ih+0BdnYFN/Cj3C816r6+p7yK+FHrVLGE4O4N9AFwykrlNlvM2HYt+Rad1Uiro6h88Ig==}
     engines: {node: 20 || >=22}
@@ -5276,6 +5293,9 @@ packages:
   pure-parse@0.0.0-beta.8:
     resolution: {integrity: sha512-9i10sb9eVsQ3RioUa8M5Y96HKW2Nw181xRdBDIwwkff9mOc4RxswXVfy2+76OgwOi6p0f8EqxlMZeK1paHfE2g==}
 
+  pure-parse@1.1.0:
+    resolution: {integrity: sha512-74Z1DelRIBvs/ObI9ZscvidXA07qJ81kj6y8nJ/u3ajG7FvdPhgcR1QZ0d0cahF7+thJAs1D1IhkCc5BivqEvQ==}
+
   qified@0.10.1:
     resolution: {integrity: sha512-+Owyggi9IxT1ePKGafcI87ubSmxol6smwJ+RAHDQlx9+9cPwFWDiKFFCPuWhr9ignlGpZ9vDQLw67N4dcTVFEA==}
     engines: {node: '>=20'}
@@ -5587,8 +5607,8 @@ packages:
   storyblok-js-client@7.9.1:
     resolution: {integrity: sha512-SZebYdrPdLohetEvmEbHmNniJJeGI0od/MQ1zHGJ6USceGBDIILQF6OVOf15FbbZQTQoSMCiCUGH1+teNjp4EQ==}
 
-  storyblok@4.27.1:
-    resolution: {integrity: sha512-bG7c9DcBz6aegtXH0gzHVbaXvOiyC+kIutmyh4rfzLDTfMYLhaGe9zmi+blyNGgY9WFeeebpXhz4f44RHY0exA==}
+  storyblok@4.35.0:
+    resolution: {integrity: sha512-es4WEnLfBB3gFWHYdLN9KmSjXX2EDmcCRrVuMoMtter/jg/kXcQiUV+sYYwgVigVH/vjf/Er6dI3NCuf9EYUHQ==}
     hasBin: true
 
   streamx@2.28.1:
@@ -7308,6 +7328,8 @@ snapshots:
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
+  '@isaacs/nonrecursive-glob-match@1.1.10': {}
+
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
@@ -7544,7 +7566,7 @@ snapshots:
       - utf-8-validate
       - vue
 
-  '@nuxt/devtools@4.3.0(@devframes/agentic@1.4.0)(@devframes/hub-ui@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@devframes/json-render@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0))(devframe@1.4.0))(@nuxt/kit@4.7.0(@nuxt/schema@4.6.4)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(rolldown@1.2.19)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.2)(vite@8.3.8)))(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(nitropack@2.13.6(bare-buffer@3.7.1)(rolldown@1.2.19)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.3.8))(rolldown@1.2.19)(rollup@4.68.2)(srvx@1.0.8)(unstorage@1.17.6(db0@0.3.4)(ioredis@5.11.1(supports-color@10.2.2)))(vite@8.3.8)(vue@3.5.46(typescript@6.0.3))':
+  '@nuxt/devtools@4.3.0(@devframes/hub-ui@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@devframes/json-render@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0))(devframe@1.4.0))(@nuxt/kit@4.7.0(@nuxt/schema@4.6.4)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(rolldown@1.2.19)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.2)(vite@8.3.8)))(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(nitropack@2.13.6(bare-buffer@3.7.1)(rolldown@1.2.19)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.3.8))(rolldown@1.2.19)(rollup@4.68.2)(srvx@1.0.8)(unstorage@1.17.6(db0@0.3.4)(ioredis@5.11.1(supports-color@10.2.2)))(vite@8.3.8)(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       '@devframes/hub': 1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0)
       '@devframes/plugin-assets': 1.4.0(devframe@1.4.0)(vite@8.3.8)
@@ -7573,7 +7595,7 @@ snapshots:
       unplugin: 3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.2)(vite@8.3.8)
       verkit: 0.5.0
       vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(yaml@2.9.1)
-      vite-plugin-vue-devtools: 9.0.0-rc.5(@devframes/agentic@1.4.0)(@vitejs/devtools@0.8.3)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.3.8)
+      vite-plugin-vue-devtools: 9.0.0-rc.5(@vitejs/devtools@0.8.3)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.3.8)
       vite-plugin-vue-tracer: 1.7.0(vite@8.3.8)(vue@3.5.46(typescript@6.0.3))
     optionalDependencies:
       nitropack: 2.13.6(bare-buffer@3.7.1)(rolldown@1.2.19)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.3.8)
@@ -7695,7 +7717,7 @@ snapshots:
       - vite
       - webpack
 
-  '@nuxt/fonts@1.2.2(@devframes/agentic@1.4.0)(@nuxt/schema@4.6.4)(cac@7.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.1)(ioredis@5.11.1(supports-color@10.2.2))(jiti@2.7.0)(lightningcss@1.33.0)(magic-string@1.4.5)(mlly@1.8.2)(postcss@8.5.32)(rolldown@1.2.19)(rollup@4.68.2)(srvx@1.0.8)(vite@8.3.8)':
+  '@nuxt/fonts@1.2.2(@nuxt/schema@4.6.4)(cac@7.1.0)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.1)(ioredis@5.11.1(supports-color@10.2.2))(jiti@2.7.0)(lightningcss@1.33.0)(magic-string@1.4.5)(mlly@1.8.2)(postcss@8.5.32)(rolldown@1.2.19)(rollup@4.68.2)(srvx@1.0.8)(vite@8.3.8)':
     dependencies:
       '@nuxt/kit': 4.7.0(@nuxt/schema@4.6.4)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(rolldown@1.2.19)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.2)(vite@8.3.8))
       defu: 6.1.7
@@ -8562,14 +8584,14 @@ snapshots:
       '@storyblok/region-helper': 1.7.0
       axe-core: 4.14.1
 
-  '@storyblok/api-client@0.13.0':
+  '@storyblok/api-client@1.1.0':
     dependencies:
       '@storyblok/region-helper': 1.7.0
       ky: 1.14.3
 
-  '@storyblok/js@6.5.0':
+  '@storyblok/js@6.6.0':
     dependencies:
-      '@storyblok/preview-bridge': 2.8.0
+      '@storyblok/preview-bridge': 2.13.0
       '@storyblok/richtext': 5.5.2
       storyblok-js-client: 7.9.1
     transitivePeerDependencies:
@@ -8581,19 +8603,28 @@ snapshots:
       '@storyblok/preview-bridge': 2.8.0
       morphdom: 2.7.8
 
-  '@storyblok/management-api-client@0.14.0':
+  '@storyblok/live-preview@1.1.0':
+    dependencies:
+      '@storyblok/preview-bridge': 2.13.0
+      morphdom: 2.7.8
+
+  '@storyblok/management-api-client@1.2.0':
     dependencies:
       '@storyblok/region-helper': 1.7.0
       ky: 1.14.3
 
-  '@storyblok/nuxt@11.3.2(nuxt@4.6.4(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.13(supports-color@10.2.2)))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.13(supports-color@10.2.2)))(@oxc-project/types@0.156.0)(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(@vue/compiler-sfc@3.5.46)(acorn@8.19.0)(bare-buffer@3.7.1)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.28.2)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(giget@3.3.1)(ioredis@5.11.1(supports-color@10.2.2))(lightningcss@1.33.0)(mlly@1.8.2)(optionator@0.9.4)(rolldown@1.2.19)(rollup-plugin-visualizer@7.1.3(rolldown@1.2.19)(rollup@4.68.2))(rollup@4.68.2)(srvx@1.0.8)(supports-color@10.2.2)(terser@5.51.2)(typescript@6.0.3)(vite@8.3.8)(vue-tsc@3.3.14(typescript@6.0.3))(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3))':
+  '@storyblok/nuxt@12.0.0(nuxt@4.6.4(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.13(supports-color@10.2.2)))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.13(supports-color@10.2.2)))(@oxc-project/types@0.156.0)(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(@vue/compiler-sfc@3.5.46)(acorn@8.19.0)(bare-buffer@3.7.1)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.28.2)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(giget@3.3.1)(ioredis@5.11.1(supports-color@10.2.2))(lightningcss@1.33.0)(mlly@1.8.2)(optionator@0.9.4)(rolldown@1.2.19)(rollup-plugin-visualizer@7.1.3(rolldown@1.2.19)(rollup@4.68.2))(rollup@4.68.2)(srvx@1.0.8)(supports-color@10.2.2)(terser@5.51.2)(typescript@6.0.3)(vite@8.3.8)(vue-tsc@3.3.14(typescript@6.0.3))(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3))':
     dependencies:
-      '@storyblok/vue': 11.5.0(vue@3.5.46(typescript@6.0.3))
+      '@storyblok/vue': 12.0.0(vue@3.5.46(typescript@6.0.3))
       nuxt: 4.6.4(@babel/plugin-syntax-jsx@7.29.7(@babel/core@7.29.13(supports-color@10.2.2)))(@babel/plugin-syntax-typescript@7.29.7(@babel/core@7.29.13(supports-color@10.2.2)))(@oxc-project/types@0.156.0)(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(@vue/compiler-sfc@3.5.46)(acorn@8.19.0)(bare-buffer@3.7.1)(confbox@0.3.2)(db0@0.3.4)(dotenv@17.4.2)(esbuild@0.28.2)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(giget@3.3.1)(ioredis@5.11.1(supports-color@10.2.2))(lightningcss@1.33.0)(mlly@1.8.2)(optionator@0.9.4)(rolldown@1.2.19)(rollup-plugin-visualizer@7.1.3(rolldown@1.2.19)(rollup@4.68.2))(rollup@4.68.2)(srvx@1.0.8)(supports-color@10.2.2)(terser@5.51.2)(typescript@6.0.3)(vite@8.3.8)(vue-tsc@3.3.14(typescript@6.0.3))(yaml@2.9.1)
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
       - vue
+
+  '@storyblok/preview-bridge@2.13.0':
+    dependencies:
+      pure-parse: 1.1.0
 
   '@storyblok/preview-bridge@2.8.0':
     dependencies:
@@ -8637,14 +8668,15 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@storyblok/schema@0.8.0':
+  '@storyblok/schema@1.2.0':
     dependencies:
       '@standard-schema/spec': 1.1.0
       zod: 4.6.7
 
-  '@storyblok/vue@11.5.0(vue@3.5.46(typescript@6.0.3))':
+  '@storyblok/vue@12.0.0(vue@3.5.46(typescript@6.0.3))':
     dependencies:
-      '@storyblok/js': 6.5.0
+      '@storyblok/api-client': 1.1.0
+      '@storyblok/live-preview': 1.1.0
       '@storyblok/richtext': 5.5.2
       vue: 3.5.46(typescript@6.0.3)
     transitivePeerDependencies:
@@ -9571,6 +9603,10 @@ snapshots:
   bottleneck@2.19.5: {}
 
   brace-expansion@5.0.12:
+    dependencies:
+      balanced-match: 4.0.4
+
+  brace-expansion@5.1.6:
     dependencies:
       balanced-match: 4.0.4
 
@@ -11489,6 +11525,11 @@ snapshots:
     dependencies:
       brace-expansion: 5.0.12
 
+  minimatch@11.0.22:
+    dependencies:
+      '@isaacs/nonrecursive-glob-match': 1.1.10
+      brace-expansion: 5.1.6
+
   minimatch@11.0.8:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
@@ -12174,6 +12215,8 @@ snapshots:
 
   pure-parse@0.0.0-beta.8: {}
 
+  pure-parse@1.1.0: {}
+
   qified@0.10.1:
     dependencies:
       hookified: 2.2.0
@@ -12519,14 +12562,14 @@ snapshots:
 
   storyblok-js-client@7.9.1: {}
 
-  storyblok@4.27.1(@types/node@26.6.6)(magicast@0.5.5):
+  storyblok@4.35.0(@types/node@26.6.6)(magicast@0.5.5):
     dependencies:
       '@inquirer/prompts': 7.10.1(@types/node@26.6.6)
-      '@storyblok/api-client': 0.13.0
-      '@storyblok/js': 6.5.0
-      '@storyblok/management-api-client': 0.14.0
+      '@storyblok/api-client': 1.1.0
+      '@storyblok/js': 6.6.0
+      '@storyblok/management-api-client': 1.2.0
       '@storyblok/region-helper': 1.7.0
-      '@storyblok/schema': 0.8.0
+      '@storyblok/schema': 1.2.0
       '@topcli/spinner': 2.1.2
       async-sema: 3.1.1
       c12: 3.3.4(magicast@0.5.5)
@@ -12539,12 +12582,13 @@ snapshots:
       jiti: 2.7.0
       json-p3: 3.0.3
       json-schema-to-typescript: 16.0.0
-      minimatch: 10.2.6
+      minimatch: 11.0.22
       octokit: 5.0.5
       ohash: 2.0.12
       open: 10.2.0
       pathe: 2.0.3
       read-package-up: 11.0.0
+      std-env: 4.3.0
     transitivePeerDependencies:
       - '@types/node'
       - bufferutil
@@ -13056,7 +13100,7 @@ snapshots:
     optionalDependencies:
       '@nuxt/kit': 4.6.4(@nuxt/schema@4.6.4)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(rolldown@1.2.19)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.2)(vite@8.3.8))
 
-  vite-plugin-vue-devtools@9.0.0-rc.5(@devframes/agentic@1.4.0)(@vitejs/devtools@0.8.3)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.3.8):
+  vite-plugin-vue-devtools@9.0.0-rc.5(@vitejs/devtools@0.8.3)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.3.8):
     dependencies:
       '@vitejs/devtools': 0.8.3(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.3.8)
       '@vitejs/devtools-kit': 0.8.3(@devframes/agentic@1.4.0)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.3.8)
